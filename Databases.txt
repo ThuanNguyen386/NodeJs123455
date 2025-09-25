@@ -1,0 +1,60 @@
+1. users
+- email: string
+- password: string
+- firstName: string
+- lastName: string
+- address: string
+- phoneNumber: string
+- gender: boolean
+- roleId: string
+- positionId: String
+- image: string
+
+2. schedules
+- id: integer
+- currentNumber: integer
+- maxNumber: integer
+- date: date
+- timeType: string
+- doctorId: integer
+
+3. histories
+- id: integer
+- patientId: integer
+- doctorId: integer
+- description: text
+- files: text
+
+4. allcodes
+- id: integer
+- key (role, status, time): string
+- type: string
+- valueEn: string
+- valueVi: string
+
+5. bookings
+- id: integer
+- statusId: string
+- doctorId: integer
+- patientId: integer
+- date: date
+- timeType: string
+
+6. clinics
+- id: integer
+- address: string
+- description: text
+- image: string
+- name: string
+
+7. specialties
+- id: integer
+- description: text
+- image: string
+- name: string
+
+8. doctor-clinic-specialty
+- id: integer
+- doctorId: integer
+- clinicId: integer
+- specialtyId: integer
